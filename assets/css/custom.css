@@ -1,0 +1,13 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h5 {
+  font-weight: 600;
+}
+
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
